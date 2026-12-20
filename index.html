@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CareerAI - AI Career Guidance</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+
+        /* =========================================
+           HOME HERO
+        ========================================= */
+
+        .home-hero {
+            min-height: calc(100vh - 90px);
+
+            padding: 55px 7% 70px;
+
+            box-sizing: border-box;
+
+            display: flex;
+
+            align-items: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ffffff 0%,
+                    #faf8ff 55%,
+                    #fff5f8 100%
+                );
+        }
+
+
+        .hero-content {
+            width: 100%;
+
+            max-width: 1200px;
+
+            margin: auto;
+        }
+
+
+        /* =========================================
+           HERO TEXT
+        ========================================= */
+
+        .hero-text {
+            text-align: center;
+
+            margin-bottom: 42px;
+        }
+
+
+        .hero-tag {
+            display: inline-block;
+
+            color: #ff4770;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 12px;
+        }
+
+
+        .hero-text h1 {
+            margin: 0;
+
+            color: #111a42;
+
+            font-family: Georgia, serif;
+
+            font-size: 52px;
+
+            line-height: 1.15;
+        }
+
+
+        .hero-text h1 span {
+            color: #5637e8;
+        }
+
+
+        .hero-text p {
+            max-width: 760px;
+
+            margin: 18px auto 0;
+
+            color: #69708c;
+
+            font-size: 16px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =========================================
+           LOGIN TITLE
+        ========================================= */
+
+        .portal-heading {
+            text-align: center;
+
+            margin-bottom: 25px;
+        }
+
+
+        .portal-heading span {
+            color: #5637e8;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+        }
+
+
+        .portal-heading h2 {
+            margin: 7px 0 0;
+
+            color: #111a42;
+
+            font-family: Georgia, serif;
+
+            font-size: 28px;
+        }
+
+
+        /* =========================================
+           LOGIN CARDS
+        ========================================= */
+
+        .login-cards {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 22px;
+
+            max-width: 1050px;
+
+            margin: auto;
+        }
+
+
+        .login-card {
+            background: #ffffff;
+
+            padding: 28px 25px;
+
+            border-radius: 20px;
+
+            text-align: center;
+
+            border: 1px solid #eeeaff;
+
+            box-shadow:
+                0 10px 30px
+                rgba(50, 40, 100, 0.08);
+
+            transition: 0.3s;
+        }
+
+
+        .login-card:hover {
+            transform: translateY(-7px);
+
+            box-shadow:
+                0 18px 38px
+                rgba(50, 40, 100, 0.13);
+        }
+
+
+        .login-card-icon {
+            width: 62px;
+
+            height: 62px;
+
+            margin: 0 auto 16px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 18px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #5637e8,
+                    #ff4770
+                );
+
+            font-size: 27px;
+        }
+
+
+        .login-card h3 {
+            margin: 0 0 9px;
+
+            color: #111a42;
+
+            font-family: Georgia, serif;
+
+            font-size: 22px;
+        }
+
+
+        .login-card p {
+            min-height: 48px;
+
+            margin: 0 0 20px;
+
+            color: #69708c;
+
+            font-size: 13px;
+
+            line-height: 1.6;
+        }
+
+
+        /* =========================================
+           PORTAL BUTTON
+        ========================================= */
+
+        .portal-btn {
+            display: inline-block;
+
+            width: 100%;
+
+            box-sizing: border-box;
+
+            padding: 12px 15px;
+
+            border-radius: 11px;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            transition: 0.3s;
+        }
+
+
+        .student-btn {
+            background: #5637e8;
+        }
+
+
+        .student-btn:hover {
+            background: #4526d4;
+
+            transform: translateY(-2px);
+        }
+
+
+        .employee-btn {
+            background: #ff4770;
+        }
+
+
+        .employee-btn:hover {
+            background: #e93660;
+
+            transform: translateY(-2px);
+        }
+
+
+        .admin-btn {
+            background:
+                linear-gradient(
+                    135deg,
+                    #5637e8,
+                    #ff4770
+                );
+        }
+
+
+        .admin-btn:hover {
+            transform: translateY(-2px);
+
+            box-shadow:
+                0 8px 20px
+                rgba(86, 55, 232, 0.22);
+        }
+
+
+        /* =========================================
+           LOWER SECTIONS
+        ========================================= */
+
+        .info-section {
+            padding: 80px 8%;
+
+            text-align: center;
+
+            background: #ffffff;
+        }
+
+
+        .info-section:nth-child(even) {
+            background:
+                linear-gradient(
+                    135deg,
+                    #faf8ff,
+                    #fff5f8
+                );
+        }
+
+
+        .info-section span {
+            color: #5637e8;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            letter-spacing: 1.5px;
+        }
+
+
+        .info-section h2 {
+            margin: 12px 0;
+
+            color: #111a42;
+
+            font-family: Georgia, serif;
+
+            font-size: 36px;
+        }
+
+
+        .info-section p {
+            max-width: 700px;
+
+            margin: auto;
+
+            color: #69708c;
+
+            font-size: 15px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =========================================
+           MOBILE
+        ========================================= */
+
+        @media (max-width: 900px) {
+
+            .home-hero {
+                padding: 50px 5% 60px;
+            }
+
+
+            .hero-text h1 {
+                font-size: 42px;
+            }
+
+
+            .login-cards {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .hero-text h1 {
+                font-size: 34px;
+            }
+
+
+            .hero-text p {
+                font-size: 14px;
+            }
+
+
+            .portal-heading h2 {
+                font-size: 24px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     NAVBAR
+========================================= -->
+
+<header class="navbar">
+
+    <div class="logo">
+        🎓 <span>Career</span><b>AI</b>
+    </div>
+
+
+    <nav>
+
+        <a href="index.html"
+           class="active">
+            HOME
+        </a>
+
+        <a href="#services">
+            SERVICES
+        </a>
+
+        <a href="#about">
+            ABOUT US
+        </a>
+
+        <a href="#contact">
+            CONTACT US
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================================
+     MAIN HERO
+========================================= -->
+
+<section class="home-hero">
+
+    <div class="hero-content">
+
+
+        <!-- HERO TEXT -->
+
+        <div class="hero-text">
+
+            <span class="hero-tag">
+                AI POWERED CAREER GUIDANCE
+            </span>
+
+
+            <h1>
+                Build Your Career With
+                <span>CareerAI</span>
+            </h1>
+
+
+            <p>
+                Discover the right career opportunities
+                based on your education, interests,
+                skills and experience.
+            </p>
+
+        </div>
+
+
+
+        <!-- LOGIN PORTALS -->
+
+        <div class="portal-heading">
+
+            <span>
+                CAREERAI PORTAL
+            </span>
+
+            <h2>
+                Choose Your Login
+            </h2>
+
+        </div>
+
+
+
+        <div class="login-cards">
+
+
+            <!-- STUDENT -->
+
+            <div class="login-card">
+
+                <div class="login-card-icon">
+                    🎓
+                </div>
+
+
+                <h3>
+                    Student Login
+                </h3>
+
+
+                <p>
+                    Find matching career roles and
+                    personalized career roadmaps.
+                </p>
+
+
+                <a href="login.html"
+                   class="portal-btn student-btn">
+
+                    STUDENT LOGIN →
+
+                </a>
+
+            </div>
+
+
+
+            <!-- EMPLOYEE -->
+
+            <div class="login-card">
+
+                <div class="login-card-icon">
+                    👨‍💼
+                </div>
+
+
+                <h3>
+                    Employee Login
+                </h3>
+
+
+                <p>
+                    Access your employee portal and
+                    assigned career activities.
+                </p>
+
+
+                <a href="employee-login.html"
+                   class="portal-btn employee-btn">
+
+                    EMPLOYEE LOGIN →
+
+                </a>
+
+            </div>
+
+
+
+            <!-- ADMIN -->
+
+            <div class="login-card">
+
+                <div class="login-card-icon">
+                    🔐
+                </div>
+
+
+                <h3>
+                    Admin Login
+                </h3>
+
+
+                <p>
+                    Manage users, employees and
+                    system activities.
+                </p>
+
+
+                <a href="admin-login.html"
+                   class="portal-btn admin-btn">
+
+                    ADMIN LOGIN →
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     SERVICES
+========================================= -->
+
+<section id="services"
+         class="info-section">
+
+    <span>
+        OUR SERVICES
+    </span>
+
+
+    <h2>
+        Smart Career Guidance
+    </h2>
+
+
+    <p>
+        CareerAI provides personalized career matching,
+        job role recommendations and step-by-step
+        career roadmaps based on your profile.
+    </p>
+
+</section>
+
+
+
+<!-- =========================================
+     ABOUT
+========================================= -->
+
+<section id="about"
+         class="info-section">
+
+    <span>
+        ABOUT CAREERAI
+    </span>
+
+
+    <h2>
+        Your Career, Your Future
+    </h2>
+
+
+    <p>
+        CareerAI helps students explore career
+        opportunities and understand suitable
+        career paths according to their skills,
+        interests and education.
+    </p>
+
+</section>
+
+
+
+<!-- =========================================
+     CONTACT
+========================================= -->
+
+<section id="contact"
+         class="info-section">
+
+    <span>
+        CONTACT US
+    </span>
+
+
+    <h2>
+        Need Help?
+    </h2>
+
+
+    <p>
+        Connect with the CareerAI team for
+        assistance with your career guidance journey.
+    </p>
+
+</section>
+
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <div class="footer-logo">
+            🎓 Career<b>AI</b>
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">
+                HOME
+            </a>
+
+            <a href="#services">
+                SERVICES
+            </a>
+
+            <a href="#about">
+                ABOUT US
+            </a>
+
+            <a href="#contact">
+                CONTACT US
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <p class="copyright">
+        © 2026 CareerAI. All rights reserved.
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
